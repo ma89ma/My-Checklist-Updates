@@ -1,11 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.1.0.apk",
-  "sha256": "ae88cc4315fd4803158b2ab7d5d244b075b4e564f0f34667545d4aa8a7a300b8",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.2.0.apk",
+  "sha256": "43e768c714f173c3ddf2fcba505335533c0062eecfd2c7a4420286ca780579fb",
   "notes": [
-    "بخش جدید صورت‌جلسه با چهار سؤال و نام و نام خانوادگی",
-    "تا پنج پاسخ برای هر سؤال و انتخاب یک اولویت",
-    "ذخیره خودکار پاسخ‌ها و آماده‌سازی پیامک با دکمه تأیید؛ حفظ پوشه‌ها و اقدامک‌ها"
+    "۱۵ طیف رنگی و سه حالت روشن، میانه و تیره در تنظیمات",
+    "سوابق متنی صورت‌جلسه در پوشه بالای فرم",
+    "ارسال پیامک با اطلاع و مجوز کاربر؛ خالی‌شدن پاسخ‌ها پس از ارسال موفق و حفظ سابقه"
   ]
 }
