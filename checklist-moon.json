@@ -1,11 +1,11 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon.apk",
-  "sha256": "f771a7079992af8ed9726de1136d34d263f7967249552ec71b9c59249652d988",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.1.0.apk",
+  "sha256": "ae88cc4315fd4803158b2ab7d5d244b075b4e564f0f34667545d4aa8a7a300b8",
   "notes": [
-    "طراحی آبی نفتی و پوشه‌های شیری",
-    "۳۰۰ پوشه، ۲۵۰ اقدامک در هر پوشه و سنجاق ۵ پوشه",
-    "انتخاب پیام‌های تلگرام و روبیکا، پشتیبانی پیامکی و به‌روزرسانی با حفظ اطلاعات"
+    "بخش جدید صورت‌جلسه با چهار سؤال و نام و نام خانوادگی",
+    "تا پنج پاسخ برای هر سؤال و انتخاب یک اولویت",
+    "ذخیره خودکار پاسخ‌ها و آماده‌سازی پیامک با دکمه تأیید؛ حفظ پوشه‌ها و اقدامک‌ها"
   ]
 }
