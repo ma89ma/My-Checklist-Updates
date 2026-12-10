@@ -1,8 +1,8 @@
 # Checklist Moon
 
-Latest Android release: **1.3.0** (versionCode 4).
+Latest Android release: **1.3.1** (versionCode 5).
 
-[Download Checklist Moon 1.3.0](https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.3.0.apk)
+[Download Checklist Moon 1.3.1](https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.3.1.apk)
 
 Install as an update over the existing app; the application ID and signing certificate are unchanged. Do not uninstall to update.
 
@@ -10,4 +10,7 @@ New local work tools: visit drafts and read-only reports with image/video/audio 
 
 Previous folders, tasks, meeting history and all 15 palettes / 3 display modes are retained.
 
-SHA-256: `6007a7c3505028a3ce9eb6012c4cc511c193284232e1da43867cc50e6ee7826a`
+SHA-256: `cdf03187173d81d13eec457f913cfb9b897d15c5bd92535698ae559772733a0c`
+
+
+1.3.1 adds a hamburger drawer and moves Settings into it. The Account and private meeting-inbox entries explicitly remain unconfigured: phone-code authentication and cross-device private delivery are not enabled without backend and SMS-provider setup. The existing disclosed SIM SMS submission remains unchanged.
