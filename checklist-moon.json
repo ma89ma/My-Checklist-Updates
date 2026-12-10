@@ -1,11 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.2.0.apk",
-  "sha256": "43e768c714f173c3ddf2fcba505335533c0062eecfd2c7a4420286ca780579fb",
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.3.0.apk",
+  "sha256": "6007a7c3505028a3ce9eb6012c4cc511c193284232e1da43867cc50e6ee7826a",
   "notes": [
-    "۱۵ طیف رنگی و سه حالت روشن، میانه و تیره در تنظیمات",
-    "سوابق متنی صورت‌جلسه در پوشه بالای فرم",
-    "ارسال پیامک با اطلاع و مجوز کاربر؛ خالی‌شدن پاسخ‌ها پس از ارسال موفق و حفظ سابقه"
+    "ثبت بازدید، پیوست عکس و فیلم و ویس و کتابخانه پروژه‌های هر همکار",
+    "ثبت ورود و خروج حضوری و دورکاری همراه با سوابق",
+    "مرور پیام‌های دریافتی اعلان‌ها، تایپ صوتی فارسی و حفظ اطلاعات قبلی"
   ]
 }
