@@ -1,23 +1,27 @@
 # HTM — original Checklist Moon Android app
 
-Latest release: **1.5.0**, versionCode 7.
+Latest release: **1.6.0**, versionCode 8.
 
-[Download the original-app update](https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.5.0.apk)
+[Download the original-app update](https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.6.0.apk)
 
-Install over the existing Checklist Moon/HTM app. The package remains `com.checklistmoon.app` and the original signing certificate is retained. **Do not uninstall to update.** Local folders, tasks, meeting history, projects, attendance and appearance settings are preserved.
+Install over the existing Checklist Moon/HTM app. The package remains `com.checklistmoon.app` and the original signing certificate is retained. **Do not uninstall to update.** Existing folders, tasks, meeting history, projects, attendance and appearance settings are preserved.
 
-This release adds company membership requests by company code, approval/rejection by the company owner, approved coworker contacts, private and group text conversations, and a company-owner-only meeting inbox. Company information and conversations are separated on the server; a company owner cannot read a private conversation without being a participant. Company creation requires a server-assigned operator role.
+## New in 1.6.0
+- Private chat attachments: images, voice, video, PDF/text/ZIP/Word/Excel. Each file supports up to 50 MiB; chat video up to 20 seconds. Visible microphone recording inside the app supports up to five minutes. Selecting or recording does not send until the user presses Send.
+- Inline image/audio/video playback after authorized download; documents open in an installed viewer. Private files are not exposed through public download links.
+- Explicit project sharing uploads the selected local report and its attachments to the chosen company. Approved coworkers browse Shared company projects; local originals remain.
+- Device biometric approval for attendance entry and exit, with an explicit settings switch for manual attendance on unsupported devices. No fingerprint template is collected. This confirms an enrolled device biometric, not an employee identity against a company biometric registry.
+- Opt-in background notifications for company messages and the owner's meeting inbox. Android WorkManager checks about every 15 minutes; network, Doze, battery restrictions and force-stop may delay execution. This is scheduled synchronization, not immediate FCM push.
 
-The profile remains email/password based, with first/last name, username, contact number, job, bio, private avatar and a small pencil edit button. A company code does not replace personal login. Confirm email before signing in where requested. Google sign-in remains unavailable.
+## Existing features
+Email/password profiles with a small pencil edit button; company-code membership requests and owner approval; approved coworker contacts; tenant-isolated direct/group text conversations; private company-owner meeting inbox; ranks 1–5 and experience/challenge description panels; local project/attendance records; retained Telegram/Rubika notification-to-action archive; 15 palettes and three display modes.
 
-Meeting answers support ranks 1–5, one main priority, and title/description panels for experience/challenge. Signed-in confirmation clearly identifies the selected company and sends over the internet to its private manager inbox. Acknowledged submissions are archived before clearing an unchanged draft; unknown/failed sends retain the draft and retry identity. There is no automatic SMS fallback. The signed-out legacy SIM SMS path remains explicitly disclosed.
+A company owner cannot read another private conversation without being a participant. File reads require room membership or access to a published same-company project. Native HTTPS streams files, and session tokens stay outside JavaScript. Pending media and drafts are preserved for retries; confirmed meetings clear only an unchanged draft after acknowledgement.
 
-Online chat is currently **text only**, refreshed while the chat is visible. Background push, online photo/video/voice/file messages and stored-voice transcription remain pending. Telegram/Rubika notification capture is a separate retained local archive, not full messenger account access; real Rubika capture remains device-dependent and needs testing.
+Android requests microphone and notification permissions for their selected feature. Configure a strong biometric in phone security settings before enabling biometric attendance. Enable background notifications in app Settings. Real two-device delivery, microphone, biometric and device-specific background behavior still require acceptance testing on phones. Rubika notification import remains device-dependent; this release does not claim to resolve that separate capture issue. Stored-voice transcription and Google/phone-code login are not implemented.
 
-Local projects, folders and attendance are not automatically uploaded or shared. Real two-device delivery, email onboarding and device-specific picker behavior require acceptance testing on phones.
+Successful Android/native, interface and tenant/file security checks:
+https://github.com/ma89ma/My-Checklist-App/actions/runs/51446527806
 
-Successful Android/native, interface and tenant-security checks:
-https://github.com/ma89ma/My-Checklist-App/actions/runs/51439831517
-
-APK SHA-256: `048c818bf3b7e31cae90ad706a4c771f3f9569466b78106dd5995bd80c017acc`
+APK SHA-256: `55b859f49f2fd19f938b5ad3267c7b2d646642cd2e99e6c023ed6e5149e8f802`
 Signing certificate SHA-256: `b1092e319889e56835d98df3cb404522bdb24ffaadac1e9faf61cdf0a1374c71`

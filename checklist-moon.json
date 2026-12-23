@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.5.0.apk",
-  "sha256": "048c818bf3b7e31cae90ad706a4c771f3f9569466b78106dd5995bd80c017acc",
+  "versionCode": 8,
+  "versionName": "1.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.6.0.apk",
+  "sha256": "55b859f49f2fd19f938b5ad3267c7b2d646642cd2e99e6c023ed6e5149e8f802",
   "notes": [
-    "عضویت در شرکت با کد و تأیید مدیر؛ جداسازی شرکت‌ها",
-    "گفت‌وگوی متنی خصوصی و گروهی بین همکاران تأییدشده",
-    "ارسال اینترنتی صورت‌جلسه به صندوق خصوصی مدیر، سوابق و رتبه‌بندی ۱ تا ۵ با توضیح"
+    "ارسال عکس، فیلم، ویس و فایل در گفت‌وگو؛ ضبط ویس داخل برنامه",
+    "اشتراک پروژه همراه پیوست‌ها برای اعضای تأییدشدهٔ شرکت",
+    "تأیید ورود و خروج با بیومتریک و اعلان‌های زمان‌بندی‌شدهٔ پس‌زمینه"
   ]
 }
