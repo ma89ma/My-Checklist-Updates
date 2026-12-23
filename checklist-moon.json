@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.6.0.apk",
-  "sha256": "55b859f49f2fd19f938b5ad3267c7b2d646642cd2e99e6c023ed6e5149e8f802",
+  "versionCode": 9,
+  "versionName": "1.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.7.0.apk",
+  "sha256": "0e72853f8a735a8a85506eda8abcd029020aab2edc8e2943b5b9ecaecf9cb136",
   "notes": [
-    "ارسال عکس، فیلم، ویس و فایل در گفت‌وگو؛ ضبط ویس داخل برنامه",
-    "اشتراک پروژه همراه پیوست‌ها برای اعضای تأییدشدهٔ شرکت",
-    "تأیید ورود و خروج با بیومتریک و اعلان‌های زمان‌بندی‌شدهٔ پس‌زمینه"
+    "ضبط ویدئومسیج و نمایش دایره‌ای در گفت‌وگو",
+    "تبدیل ویس فارسی به متن روی گوشی با دریافت مدل ۵۳ مگابایتی",
+    "زیرساخت ورود گوگل و اعلان فوری؛ فعال‌سازی پس از اتصال سرویس واقعی"
   ]
 }
