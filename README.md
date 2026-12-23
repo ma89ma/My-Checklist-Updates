@@ -1,16 +1,16 @@
-# Checklist Moon
+# HTM — original Checklist Moon Android app
 
-Latest Android release: **1.3.1** (versionCode 5).
+Latest release: **1.4.0**, versionCode 6.
 
-[Download Checklist Moon 1.3.1](https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.3.1.apk)
+[Download the original-app update](https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.4.0.apk)
 
-Install as an update over the existing app; the application ID and signing certificate are unchanged. Do not uninstall to update.
+Install over Checklist Moon 1.3.1. The display name is HTM; the package remains `com.checklistmoon.app` and the original signing certificate is retained. Do not uninstall to update. Existing folders, tasks, meeting history, visits, attendance and appearance choices remain local and are preserved.
 
-New local work tools: visit drafts and read-only reports with image/video/audio attachments, compact staff folders and searchable project library, office/remote attendance history, local notification conversations for configured contacts and group titles, and Persian live dictation through the phone's speech provider. Data remains separate on each phone. Replying opens Telegram/Rubika. This is not full account synchronization or stored-audio-file transcription.
+This release connects the approved email/password account UI and pencil-edit profile to the existing HTMC Supabase project. Profiles include first/last name, username, contact number, job, bio and private avatar. Sessions are stored using Android Keystore-backed AES-GCM encryption. Signup may require email confirmation; return to the app and sign in after confirming. Google sign-in is visibly disabled because its provider is not configured. Real first registration, email delivery and device picker behavior require an on-device check by the user.
 
-Previous folders, tasks, meeting history and all 15 palettes / 3 display modes are retained.
+Local tasks, visits and attendance are not automatically cloud-synchronized. Online inter-user messaging and the private manager meeting inbox remain pending; the existing clearly disclosed SIM SMS meeting submission is retained.
 
-SHA-256: `cdf03187173d81d13eec457f913cfb9b897d15c5bd92535698ae559772733a0c`
+Build and UI/native tests: https://github.com/ma89ma/My-Checklist-App/actions/runs/51420612343
 
-
-1.3.1 adds a hamburger drawer and moves Settings into it. The Account and private meeting-inbox entries explicitly remain unconfigured: phone-code authentication and cross-device private delivery are not enabled without backend and SMS-provider setup. The existing disclosed SIM SMS submission remains unchanged.
+APK SHA-256: `427785d7bcd17a8ef54dd61d3ca63cf03754a6583c750b04b6adcadc66074590`
+Signing certificate SHA-256: `b1092e319889e56835d98df3cb404522bdb24ffaadac1e9faf61cdf0a1374c71`

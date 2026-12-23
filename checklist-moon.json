@@ -1,10 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.3.1.apk",
-  "sha256": "cdf03187173d81d13eec457f913cfb9b897d15c5bd92535698ae559772733a0c",
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.4.0.apk",
+  "sha256": "427785d7bcd17a8ef54dd61d3ca63cf03754a6583c750b04b6adcadc66074590",
   "notes": [
-    "منوی همبرگری و انتقال تنظیمات به داخل منو",
-    "نمایش وضعیت راه‌اندازی حساب پیامکی و صندوق خصوصی صورت‌جلسه‌ها؛ دریافت آنلاین هنوز فعال نیست"
+    "ورود و ثبت‌نام با ایمیل در همان برنامه اصلی؛ نام نمایشی HTM",
+    "پروفایل با نام، نام خانوادگی، آیدی، شماره، شغل و عکس؛ ویرایش با مداد کوچک",
+    "حفظ ورود با ذخیره امن؛ استفاده از نام پروفایل در فرم‌های خالی؛ حفظ اطلاعات قبلی"
   ]
 }
