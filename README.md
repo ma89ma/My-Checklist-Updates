@@ -1,16 +1,23 @@
 # HTM — original Checklist Moon Android app
 
-Latest release: **1.4.0**, versionCode 6.
+Latest release: **1.5.0**, versionCode 7.
 
-[Download the original-app update](https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.4.0.apk)
+[Download the original-app update](https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.5.0.apk)
 
-Install over Checklist Moon 1.3.1. The display name is HTM; the package remains `com.checklistmoon.app` and the original signing certificate is retained. Do not uninstall to update. Existing folders, tasks, meeting history, visits, attendance and appearance choices remain local and are preserved.
+Install over the existing Checklist Moon/HTM app. The package remains `com.checklistmoon.app` and the original signing certificate is retained. **Do not uninstall to update.** Local folders, tasks, meeting history, projects, attendance and appearance settings are preserved.
 
-This release connects the approved email/password account UI and pencil-edit profile to the existing HTMC Supabase project. Profiles include first/last name, username, contact number, job, bio and private avatar. Sessions are stored using Android Keystore-backed AES-GCM encryption. Signup may require email confirmation; return to the app and sign in after confirming. Google sign-in is visibly disabled because its provider is not configured. Real first registration, email delivery and device picker behavior require an on-device check by the user.
+This release adds company membership requests by company code, approval/rejection by the company owner, approved coworker contacts, private and group text conversations, and a company-owner-only meeting inbox. Company information and conversations are separated on the server; a company owner cannot read a private conversation without being a participant. Company creation requires a server-assigned operator role.
 
-Local tasks, visits and attendance are not automatically cloud-synchronized. Online inter-user messaging and the private manager meeting inbox remain pending; the existing clearly disclosed SIM SMS meeting submission is retained.
+The profile remains email/password based, with first/last name, username, contact number, job, bio, private avatar and a small pencil edit button. A company code does not replace personal login. Confirm email before signing in where requested. Google sign-in remains unavailable.
 
-Build and UI/native tests: https://github.com/ma89ma/My-Checklist-App/actions/runs/51420612343
+Meeting answers support ranks 1–5, one main priority, and title/description panels for experience/challenge. Signed-in confirmation clearly identifies the selected company and sends over the internet to its private manager inbox. Acknowledged submissions are archived before clearing an unchanged draft; unknown/failed sends retain the draft and retry identity. There is no automatic SMS fallback. The signed-out legacy SIM SMS path remains explicitly disclosed.
 
-APK SHA-256: `427785d7bcd17a8ef54dd61d3ca63cf03754a6583c750b04b6adcadc66074590`
+Online chat is currently **text only**, refreshed while the chat is visible. Background push, online photo/video/voice/file messages and stored-voice transcription remain pending. Telegram/Rubika notification capture is a separate retained local archive, not full messenger account access; real Rubika capture remains device-dependent and needs testing.
+
+Local projects, folders and attendance are not automatically uploaded or shared. Real two-device delivery, email onboarding and device-specific picker behavior require acceptance testing on phones.
+
+Successful Android/native, interface and tenant-security checks:
+https://github.com/ma89ma/My-Checklist-App/actions/runs/51439831517
+
+APK SHA-256: `048c818bf3b7e31cae90ad706a4c771f3f9569466b78106dd5995bd80c017acc`
 Signing certificate SHA-256: `b1092e319889e56835d98df3cb404522bdb24ffaadac1e9faf61cdf0a1374c71`

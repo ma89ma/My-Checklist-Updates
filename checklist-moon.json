@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.4.0.apk",
-  "sha256": "427785d7bcd17a8ef54dd61d3ca63cf03754a6583c750b04b6adcadc66074590",
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.5.0.apk",
+  "sha256": "048c818bf3b7e31cae90ad706a4c771f3f9569466b78106dd5995bd80c017acc",
   "notes": [
-    "ورود و ثبت‌نام با ایمیل در همان برنامه اصلی؛ نام نمایشی HTM",
-    "پروفایل با نام، نام خانوادگی، آیدی، شماره، شغل و عکس؛ ویرایش با مداد کوچک",
-    "حفظ ورود با ذخیره امن؛ استفاده از نام پروفایل در فرم‌های خالی؛ حفظ اطلاعات قبلی"
+    "عضویت در شرکت با کد و تأیید مدیر؛ جداسازی شرکت‌ها",
+    "گفت‌وگوی متنی خصوصی و گروهی بین همکاران تأییدشده",
+    "ارسال اینترنتی صورت‌جلسه به صندوق خصوصی مدیر، سوابق و رتبه‌بندی ۱ تا ۵ با توضیح"
   ]
 }
