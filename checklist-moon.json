@@ -1,11 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.7.0.apk",
-  "sha256": "0e72853f8a735a8a85506eda8abcd029020aab2edc8e2943b5b9ecaecf9cb136",
+  "versionCode": 10,
+  "versionName": "1.7.1",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.7.1.apk",
+  "sha256": "77f64f7d44b3f5d05e6ed5b14345f9e37fc0186d32eb7291c819983c48b6598c",
   "notes": [
-    "ضبط ویدئومسیج و نمایش دایره‌ای در گفت‌وگو",
-    "تبدیل ویس فارسی به متن روی گوشی با دریافت مدل ۵۳ مگابایتی",
-    "زیرساخت ورود گوگل و اعلان فوری؛ فعال‌سازی پس از اتصال سرویس واقعی"
+    "ویرایش دستی زمان ورود و خروج از مداد کوچک کنار هر سابقه",
+    "انتقال انتخاب شرکت و گزینه‌های پیام‌رسان به منوی کوچک کنار عنوان"
   ]
 }
