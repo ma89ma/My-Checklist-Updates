@@ -1,0 +1,21 @@
+name: Publish verified update 1.7.1
+on:
+  push:
+    branches: [main]
+    paths: ['release-parts/1.7.1/**', '.github/workflows/assemble-171.yml', 'tools/assemble-171.py']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and assemble signed update
+        run: python3 tools/assemble-171.py
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add checklist-moon-1.7.1.apk checklist-moon.apk checklist-moon.json README.md release-parts/1.7.1/
+          git commit -m "Publish verified original-app update 1.7.1"
+          git push origin HEAD:main
