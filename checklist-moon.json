@@ -1,10 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.1",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.7.1.apk",
-  "sha256": "77f64f7d44b3f5d05e6ed5b14345f9e37fc0186d32eb7291c819983c48b6598c",
+  "versionCode": 11,
+  "versionName": "1.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.8.0.apk",
+  "sha256": "2119c7101c8c890d7445a3824e05c89e26fd0e2380d8ff52d5b7f3b83d4836ba",
   "notes": [
-    "ویرایش دستی زمان ورود و خروج از مداد کوچک کنار هر سابقه",
-    "انتقال انتخاب شرکت و گزینه‌های پیام‌رسان به منوی کوچک کنار عنوان"
+    "طراحی تازهٔ گفت‌وگوها و ضبط داخلی ویس و ویدئومسیج",
+    "حذف پیام و چت، سنجاق پیام و بازگردانی ۵ثانیه‌ای",
+    "حذف انتخابی سوابق حضور با فرصت بازگردانی"
   ]
 }
