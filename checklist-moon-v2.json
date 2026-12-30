@@ -1,54 +1,55 @@
 {
   "format": "apk-zip-parts-v1",
-  "versionCode": 14,
-  "versionName": "1.9.2",
-  "sha256": "f06ad5360dfd98328cf03695542e7ccd7b73fbda65ebff084e65436a578c4082",
-  "archiveSha256": "c0129d64521b5d0b759f0a5e130fd45ef36138ce114fc0f88f1e2dbe6f4237c1",
+  "versionCode": 15,
+  "versionName": "1.9.3",
+  "sha256": "0da401dfb41251821adc78f58d89076a2d9efc75dd17f13dd4ab79373308fcbd",
+  "archiveSha256": "d324f080b97f38e6fe69fbb995879f2c814293a08915bb46b1b704b9d5078f6c",
   "notes": [
-    "حذف محدودیت زمانی پنج دقیقه‌ای ویس و تبدیل کامل ویس‌های طولانی؛ ضبط فشرده",
-    "به‌روزرسانی نسخه‌های بعدی بدون انتظار برای ساخت فایل واحد در گیت‌هاب",
-    "نقشه جدید، ویدئومسیج دایره‌ای، تبدیل زنده ویس فارسی و تنظیمات اعلان (نسخه‌های قبلی)"
+    "پاک‌شدن شهرهای نمونه و امکان حذف و بازگردانی شهر از نقشه و پوشه‌ها",
+    "حذف بازدید از داخل پوشه با امکان بازگردانی",
+    "ضبط مستقیم ویس با یک لمس و تبدیل فارسی بدون پنجره تأیید دانلود",
+    "تبدیل مستقیم ویس ارسالی و دریافتی به متن و حفظ ضبط طولانی"
   ],
   "parts": [
     {
-      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-1",
-      "size": 2329622,
-      "sha256": "f0cc186cab21017a3baf12c4aaf7ffb69c86e4b989c03e28e854aadcfdb15eef"
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/15/part-1",
+      "size": 2321097,
+      "sha256": "5583d1793c4ef025870bbc68f0e992cbae69eaaa65ea8f6395b373c866d9d933"
     },
     {
-      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-2",
-      "size": 2329622,
-      "sha256": "6ce34265a1367166d3f62c0b13ae061914178cdf8e0000549eb4402f8cccfd3c"
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/15/part-2",
+      "size": 2321097,
+      "sha256": "6ff960a3334ceea4bcb07c7e42d1d12969f3aaa93ffd3632aa71cba27ec7e07d"
     },
     {
-      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-3",
-      "size": 2329622,
-      "sha256": "9d1b530001c36402220741b6b9bd811bfff3d85506e84291f36c7c1ea1e2f66e"
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/15/part-3",
+      "size": 2321097,
+      "sha256": "1f64392f5ee466e89796380c4fc67bfdde9b26b6694039e7be943c8323464dee"
     },
     {
-      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-4",
-      "size": 2329622,
-      "sha256": "454f64165cd4798647077fea85f2691bac3b8e7c49d0595e6ccd512e08e97df2"
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/15/part-4",
+      "size": 2321097,
+      "sha256": "f0b7a72dc840249a0339750577a6e43c2c0451696d435c0fc93befdaa5b796ca"
     },
     {
-      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-5",
-      "size": 2329622,
-      "sha256": "9f8e894808d4acd382e78c268fea0c98be400cca92298696e6e96d1c414e9083"
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/15/part-5",
+      "size": 2321097,
+      "sha256": "07c90668a8fbcf521042dcbab23e5d478f06f60980719791d3e4b76e43139d69"
     },
     {
-      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-6",
-      "size": 2329622,
-      "sha256": "9ff98f6f55f1746c170cf4e192ab000605700987e4e91b8b2ef2d51f1ed413e8"
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/15/part-6",
+      "size": 2321097,
+      "sha256": "08db218ef89ca8ac831bc82e85881aa655e0808e0733614a17f36de378d8fc9a"
     },
     {
-      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-7",
-      "size": 2329622,
-      "sha256": "38a8507cd147242106dcfdf9f030ba6e2a7f9aedad3d070e8ff813a889c8e8d6"
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/15/part-7",
+      "size": 2321097,
+      "sha256": "a6b3b81f486f3696c1c37f209b7b281f45c220fe6ef7e50ce4a8a4f833b6ed42"
     },
     {
-      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-8",
-      "size": 2329619,
-      "sha256": "0960aa1669e4121e4955fb4c576182d05f73bd9f3df85c94064b7b1aff4ace75"
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/15/part-8",
+      "size": 2321095,
+      "sha256": "1fd52d43f2f05c3c23c211199a42e456b6090640085ffb69a2de492a4ccdd1c1"
     }
   ]
 }
