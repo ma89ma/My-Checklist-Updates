@@ -1,0 +1,54 @@
+{
+  "format": "apk-zip-parts-v1",
+  "versionCode": 14,
+  "versionName": "1.9.2",
+  "sha256": "f06ad5360dfd98328cf03695542e7ccd7b73fbda65ebff084e65436a578c4082",
+  "archiveSha256": "c0129d64521b5d0b759f0a5e130fd45ef36138ce114fc0f88f1e2dbe6f4237c1",
+  "notes": [
+    "حذف محدودیت زمانی پنج دقیقه‌ای ویس و تبدیل کامل ویس‌های طولانی؛ ضبط فشرده",
+    "به‌روزرسانی نسخه‌های بعدی بدون انتظار برای ساخت فایل واحد در گیت‌هاب",
+    "نقشه جدید، ویدئومسیج دایره‌ای، تبدیل زنده ویس فارسی و تنظیمات اعلان (نسخه‌های قبلی)"
+  ],
+  "parts": [
+    {
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-1",
+      "size": 2329622,
+      "sha256": "f0cc186cab21017a3baf12c4aaf7ffb69c86e4b989c03e28e854aadcfdb15eef"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-2",
+      "size": 2329622,
+      "sha256": "6ce34265a1367166d3f62c0b13ae061914178cdf8e0000549eb4402f8cccfd3c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-3",
+      "size": 2329622,
+      "sha256": "9d1b530001c36402220741b6b9bd811bfff3d85506e84291f36c7c1ea1e2f66e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-4",
+      "size": 2329622,
+      "sha256": "454f64165cd4798647077fea85f2691bac3b8e7c49d0595e6ccd512e08e97df2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-5",
+      "size": 2329622,
+      "sha256": "9f8e894808d4acd382e78c268fea0c98be400cca92298696e6e96d1c414e9083"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-6",
+      "size": 2329622,
+      "sha256": "9ff98f6f55f1746c170cf4e192ab000605700987e4e91b8b2ef2d51f1ed413e8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-7",
+      "size": 2329622,
+      "sha256": "38a8507cd147242106dcfdf9f030ba6e2a7f9aedad3d070e8ff813a889c8e8d6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/update-chunks/14/part-8",
+      "size": 2329619,
+      "sha256": "0960aa1669e4121e4955fb4c576182d05f73bd9f3df85c94064b7b1aff4ace75"
+    }
+  ]
+}
