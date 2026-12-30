@@ -1,11 +1,12 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.8.0.apk",
-  "sha256": "2119c7101c8c890d7445a3824e05c89e26fd0e2380d8ff52d5b7f3b83d4836ba",
+  "versionCode": 13,
+  "versionName": "1.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/ma89ma/My-Checklist-Updates/main/checklist-moon-1.9.1.apk",
+  "sha256": "63b5e3ccf7ca3bfa1b624979a1e3367ea04b0945dfa1d2e70420378b66c017e6",
   "notes": [
-    "طراحی تازهٔ گفت‌وگوها و ضبط داخلی ویس و ویدئومسیج",
-    "حذف پیام و چت، سنجاق پیام و بازگردانی ۵ثانیه‌ای",
-    "حذف انتخابی سوابق حضور با فرصت بازگردانی"
+    "نقشه با طراحی مشابه نشان، برچسب‌های فارسی و جست‌وجوی دقیق‌تر",
+    "ویس با تبدیل لحظه‌ای فارسی به متن و تبدیل ویس‌های ارسالی و دریافتی",
+    "ویدئومسیج دایره‌ای روی صفحه گفتگو",
+    "تنظیمات اعلان، خواندن نام فرستنده، صدا، لرزش و پیش‌نمایش"
   ]
 }
