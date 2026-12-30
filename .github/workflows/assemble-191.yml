@@ -1,0 +1,27 @@
+name: Publish verified update 1.9.1
+on:
+  push:
+    branches: [main]
+    paths: ['release-parts/1.9.1/**', '.github/workflows/assemble-191.yml', 'tools/assemble-191.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: htm-publish-191
+  cancel-in-progress: false
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify and assemble signed update
+        run: python3 tools/assemble-191.py
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add checklist-moon-1.9.1.apk checklist-moon.apk checklist-moon.json README.md release-parts/1.9.1/
+          git commit -m "Publish verified original-app update 1.9.1"
+          git push origin HEAD:main
